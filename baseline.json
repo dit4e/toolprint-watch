@@ -3,7 +3,7 @@
   "generator": "toolprint/0.3.8",
   "heuristics_version": 2,
   "created_at": "2026-09-01T21:36:54Z",
-  "approved_at": "2026-11-28T15:33:39Z",
+  "approved_at": "2026-12-02T02:30:01Z",
   "approved_by": "watch workflow",
   "note": "initial watchlist observation",
   "exceptions": [],
@@ -1928,7 +1928,7 @@
       "toolset_hash": "3b185c64a7ce11185238deaefbae6c679e681a1017568a319b7e348acf8107df",
       "transport": "stdio",
       "auth_method": "none",
-      "server_version": "4.0.0-beta.11",
+      "server_version": "4.0.0-beta.12",
       "version_pinned": false,
       "tools": {
         "acr": {
@@ -6814,7 +6814,7 @@
       "toolset_hash": "829c8b8430bd887c1f5718c25fa8a7a0c91ee1eb07807ddf4770d49057056053",
       "transport": "http",
       "auth_method": "none",
-      "server_version": "4.9.1",
+      "server_version": "4.9.2",
       "version_pinned": false,
       "tools": {
         "query-docs": {
@@ -6915,7 +6915,7 @@
       "toolset_hash": "829c8b8430bd887c1f5718c25fa8a7a0c91ee1eb07807ddf4770d49057056053",
       "transport": "stdio",
       "auth_method": "none",
-      "server_version": "4.9.1",
+      "server_version": "4.9.2",
       "version_pinned": false,
       "tools": {
         "query-docs": {
