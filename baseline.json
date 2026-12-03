@@ -3,7 +3,7 @@
   "generator": "toolprint/0.3.8",
   "heuristics_version": 2,
   "created_at": "2026-09-01T21:36:54Z",
-  "approved_at": "2026-12-02T02:30:01Z",
+  "approved_at": "2026-12-03T07:21:50Z",
   "approved_by": "watch workflow",
   "note": "initial watchlist observation",
   "exceptions": [],
@@ -5438,7 +5438,7 @@
       "toolset_hash": "2c29e1df80562fcfb5f9e03bc19a98c70fc772ffc7b38af1721d47f603293e55",
       "transport": "stdio",
       "auth_method": "none",
-      "server_version": "1.14.0",
+      "server_version": "1.15.0",
       "version_pinned": false,
       "tools": {
         "click": {
@@ -9411,10 +9411,10 @@
     },
     "k8s@stdio:npx": {
       "instructions_hash": "b531c067f0f4019604742f73558c5db092c7151793a4759fffb9a92fa13326fd",
-      "toolset_hash": "9f4bcee6a59aff3ccc1a8219c53937359728b37e63b50e7469090812793cff5c",
+      "toolset_hash": "20ed99c9da95943764b9cfabcd369a23e77246202f4e94512a1878003d485d21",
       "transport": "stdio",
       "auth_method": "none",
-      "server_version": "4.2.3",
+      "server_version": "4.2.4",
       "version_pinned": false,
       "tools": {
         "cleanup": {
@@ -9521,9 +9521,9 @@
         },
         "install_helm_chart": {
           "annotations_hash": "eb87dc6b037d748e5b790f51edfff0fe0561d7f8fd90f907ffe8710b2536bf05",
-          "composite_hash": "5bf04cf4ef1c6659fbe2a5b0986d8668e00737c1ef0af7d905548ce5cd7fa2b8",
+          "composite_hash": "e48f3465a5be82dbd2c7ade072eba50610aa2c080258554a3840bb79850e0ef0",
           "description_hash": "ee641ee3dee44a00db765757c2aebe782a5297efab555855467e30dc86a2f60f",
-          "schema_hash": "cc6118e047ca756b540f6e161546193ee49dc391d3998a649bfec7898f9a167c",
+          "schema_hash": "4fa56a0e0b6a8003945851309111194b852180fa3e2439a9c24b3da687d316f8",
           "schema_resolution": "resolved",
           "effect": "irreversible",
           "declared_ceiling": null,
@@ -9569,7 +9569,10 @@
           "description_text_hash": "e2322c4fea31142df9ebc7e069b780a5e6cc35096450048c65ea724d5f917545",
           "description_sentences": [
             "e2322c4fea31142d"
-          ]
+          ],
+          "approved_at": "2026-12-03T07:21:50Z",
+          "approved_by": "watch workflow",
+          "note": "observed 2026-12-03"
         },
         "kubectl_apply": {
           "annotations_hash": "eb87dc6b037d748e5b790f51edfff0fe0561d7f8fd90f907ffe8710b2536bf05",
