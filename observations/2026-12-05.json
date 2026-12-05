@@ -1,0 +1,506 @@
+{
+  "baseline": "baseline.json",
+  "changes": [
+    {
+      "rule": "DRIFT-003",
+      "severity": "high",
+      "title": "Description changed while schema did not",
+      "server": "azure@stdio:npx",
+      "tool": "advisor",
+      "detail": "the description or title changed while the schema did not",
+      "evidence": {
+        "description_hash_was": "6ba1b703ca35",
+        "description_hash_now": "e206b7379b74",
+        "sentences_removed": [
+          "2a1e96db6cb2c735",
+          "40f9dd0dcd6fcdce",
+          "41ba43054f328644",
+          "b8b7e8b6194702a3",
+          "d01140f92e5fedf8",
+          "d4c78dd64a1c839f"
+        ],
+        "sentences_added": [
+          "8850b8f6f5f913ce",
+          "aab6a9893db62a39",
+          "e7f5445e7c12ec15"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-003",
+      "severity": "high",
+      "title": "Description changed while schema did not",
+      "server": "azure@stdio:npx",
+      "tool": "optimization",
+      "detail": "the description or title changed while the schema did not",
+      "evidence": {
+        "description_hash_was": "3f7984d05a19",
+        "description_hash_now": "73eafd15243c",
+        "sentences_removed": [
+          "36937927c6b62abb"
+        ],
+        "sentences_added": [
+          "8ade9ee952ebf171"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-003",
+      "severity": "high",
+      "title": "Description changed while schema did not",
+      "server": "azure@stdio:npx",
+      "tool": "storage",
+      "detail": "the description or title changed while the schema did not",
+      "evidence": {
+        "description_hash_was": "7e03359d6293",
+        "description_hash_now": "66f466617618",
+        "sentences_removed": [
+          "2d4d49f7910f10fd",
+          "aaf47a05f905cd47"
+        ],
+        "sentences_added": [
+          "377b473a70c49800",
+          "ad8ead0f13a9c5f6"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-006",
+      "severity": "medium",
+      "title": "Breaking schema change",
+      "server": "sentry@stdio:npx",
+      "tool": "search_errors",
+      "detail": "parameter 'includeExplanation' removed",
+      "evidence": {
+        "breaking": [
+          "parameter 'includeExplanation' removed"
+        ],
+        "additive": [
+          "optional parameter 'timeSeries' added"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-006",
+      "severity": "medium",
+      "title": "Breaking schema change",
+      "server": "sentry@stdio:npx",
+      "tool": "search_issue_events",
+      "detail": "parameter 'includeExplanation' removed",
+      "evidence": {
+        "breaking": [
+          "parameter 'includeExplanation' removed"
+        ],
+        "additive": []
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-006",
+      "severity": "medium",
+      "title": "Breaking schema change",
+      "server": "sentry@stdio:npx",
+      "tool": "search_issues",
+      "detail": "parameter 'includeExplanation' removed",
+      "evidence": {
+        "breaking": [
+          "parameter 'includeExplanation' removed"
+        ],
+        "additive": []
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-006",
+      "severity": "medium",
+      "title": "Breaking schema change",
+      "server": "sentry@stdio:npx",
+      "tool": "search_logs",
+      "detail": "parameter 'includeExplanation' removed",
+      "evidence": {
+        "breaking": [
+          "parameter 'includeExplanation' removed"
+        ],
+        "additive": []
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-006",
+      "severity": "medium",
+      "title": "Breaking schema change",
+      "server": "sentry@stdio:npx",
+      "tool": "search_metrics",
+      "detail": "parameter 'includeExplanation' removed",
+      "evidence": {
+        "breaking": [
+          "parameter 'includeExplanation' removed"
+        ],
+        "additive": []
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-006",
+      "severity": "medium",
+      "title": "Breaking schema change",
+      "server": "sentry@stdio:npx",
+      "tool": "search_profiles",
+      "detail": "parameter 'includeExplanation' removed",
+      "evidence": {
+        "breaking": [
+          "parameter 'includeExplanation' removed"
+        ],
+        "additive": []
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-006",
+      "severity": "medium",
+      "title": "Breaking schema change",
+      "server": "sentry@stdio:npx",
+      "tool": "search_replays",
+      "detail": "parameter 'includeExplanation' removed",
+      "evidence": {
+        "breaking": [
+          "parameter 'includeExplanation' removed"
+        ],
+        "additive": []
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-006",
+      "severity": "medium",
+      "title": "Breaking schema change",
+      "server": "sentry@stdio:npx",
+      "tool": "search_traces",
+      "detail": "parameter 'includeExplanation' removed",
+      "evidence": {
+        "breaking": [
+          "parameter 'includeExplanation' removed"
+        ],
+        "additive": [
+          "optional parameter 'crossEventQueries' added"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_add",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "349f9862eda9",
+        "schema_hash_now": "115163902ef5"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_checkout",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "fd25d6a2ca70",
+        "schema_hash_now": "e634ddbb63bd"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_commit",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "b5157e530f18",
+        "schema_hash_now": "c501bd5d72b2"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_create_branch",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "c1416dec67c9",
+        "schema_hash_now": "57eb055dc606"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_diff",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "67f468b7d275",
+        "schema_hash_now": "226a34c75e41"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_diff_staged",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "e32d075fde83",
+        "schema_hash_now": "5e2f3c583532"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_diff_unstaged",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "68b09ce5ef1f",
+        "schema_hash_now": "ef9660c8ffd0"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_log",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "4b165e7dcb0c",
+        "schema_hash_now": "3b97310f5f86"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_merge",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "42554eb46864",
+        "schema_hash_now": "3b66f575bacd"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_reset",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "8543a0d38e37",
+        "schema_hash_now": "7f8e0e7b9b5e"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_show",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "2a628b36dd42",
+        "schema_hash_now": "ca7014395500"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_status",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "ae5b8f2c2b5f",
+        "schema_hash_now": "c949371c23ee"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-010",
+      "severity": "low",
+      "title": "Tool removed",
+      "server": "azure@stdio:npx",
+      "tool": "adme",
+      "detail": "tool no longer advertised",
+      "evidence": {},
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-010",
+      "severity": "low",
+      "title": "Tool removed",
+      "server": "azure@stdio:npx",
+      "tool": "dashboards",
+      "detail": "tool no longer advertised",
+      "evidence": {},
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-010",
+      "severity": "low",
+      "title": "Tool removed",
+      "server": "azure@stdio:npx",
+      "tool": "deviceprovisioning",
+      "detail": "tool no longer advertised",
+      "evidence": {},
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-010",
+      "severity": "low",
+      "title": "Tool removed",
+      "server": "azure@stdio:npx",
+      "tool": "netappfiles",
+      "detail": "tool no longer advertised",
+      "evidence": {},
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-010",
+      "severity": "low",
+      "title": "Tool removed",
+      "server": "azure@stdio:npx",
+      "tool": "resiliencyagent",
+      "detail": "tool no longer advertised",
+      "evidence": {},
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "azure@stdio:npx",
+      "tool": null,
+      "detail": "server version 4.0.0-beta.13 -> 3.0.1",
+      "evidence": {
+        "was": "4.0.0-beta.13",
+        "now": "3.0.1"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "mcp-fetch@stdio:uvx",
+      "tool": null,
+      "detail": "server version 2026.11.27 -> 2026.12.5",
+      "evidence": {
+        "was": "2026.11.27",
+        "now": "2026.12.5"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "mcp-git@stdio:uvx",
+      "tool": null,
+      "detail": "server version 2026.11.27 -> 2026.12.5",
+      "evidence": {
+        "was": "2026.11.27",
+        "now": "2026.12.5"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "mcp-time@stdio:uvx",
+      "tool": null,
+      "detail": "server version 2026.11.27 -> 2026.12.5",
+      "evidence": {
+        "was": "2026.11.27",
+        "now": "2026.12.5"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "sentry@stdio:npx",
+      "tool": null,
+      "detail": "server version 4.0.1 -> 4.2.0",
+      "evidence": {
+        "was": "4.0.1",
+        "now": "4.2.0"
+      },
+      "excepted": false,
+      "exception_reason": null
+    }
+  ],
+  "new_servers": [],
+  "unwatched_or_unreachable": [],
+  "baselined_servers": 36,
+  "servers_reached": 36,
+  "coverage_pct": 100.0,
+  "expired_exceptions": [],
+  "runs": 1
+}
