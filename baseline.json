@@ -3,7 +3,7 @@
   "generator": "toolprint/0.3.8",
   "heuristics_version": 2,
   "created_at": "2026-09-01T21:36:54Z",
-  "approved_at": "2026-12-05T15:40:03Z",
+  "approved_at": "2026-12-06T15:42:13Z",
   "approved_by": "watch workflow",
   "note": "initial watchlist observation",
   "exceptions": [],
@@ -6593,7 +6593,7 @@
       "toolset_hash": "829c8b8430bd887c1f5718c25fa8a7a0c91ee1eb07807ddf4770d49057056053",
       "transport": "http",
       "auth_method": "none",
-      "server_version": "4.9.4",
+      "server_version": "4.9.6",
       "version_pinned": false,
       "tools": {
         "query-docs": {
@@ -6694,7 +6694,7 @@
       "toolset_hash": "829c8b8430bd887c1f5718c25fa8a7a0c91ee1eb07807ddf4770d49057056053",
       "transport": "stdio",
       "auth_method": "none",
-      "server_version": "4.9.4",
+      "server_version": "4.9.6",
       "version_pinned": false,
       "tools": {
         "query-docs": {
@@ -19391,7 +19391,7 @@
       "toolset_hash": "99f7542dcdbfcdeb55fdf1a15a5e2c8f3e8da37023cd8aca8b21a9250fac6666",
       "transport": "stdio",
       "auth_method": "none",
-      "server_version": "4.2.0",
+      "server_version": "4.6.0",
       "version_pinned": false,
       "tools": {
         "analyze_issue_with_seer": {
