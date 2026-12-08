@@ -3,7 +3,7 @@
   "generator": "toolprint/0.3.8",
   "heuristics_version": 2,
   "created_at": "2026-09-01T21:36:54Z",
-  "approved_at": "2026-12-06T15:42:13Z",
+  "approved_at": "2026-12-08T18:26:58Z",
   "approved_by": "watch workflow",
   "note": "initial watchlist observation",
   "exceptions": [],
@@ -1928,7 +1928,7 @@
       "toolset_hash": "85498bcf11fc450c88c2f92c3699999673621c0b7a201f0553217d2f404d09e7",
       "transport": "stdio",
       "auth_method": "none",
-      "server_version": "3.0.1",
+      "server_version": "3.0.2",
       "version_pinned": false,
       "tools": {
         "acr": {
@@ -6590,16 +6590,16 @@
     },
     "context7-remote@http:mcp.context7.com": {
       "instructions_hash": "b531c067f0f4019604742f73558c5db092c7151793a4759fffb9a92fa13326fd",
-      "toolset_hash": "829c8b8430bd887c1f5718c25fa8a7a0c91ee1eb07807ddf4770d49057056053",
+      "toolset_hash": "418776083427b46ff8cd45e543b6c4a5e91532b4caa1d7c2a4199f61bf8889e6",
       "transport": "http",
       "auth_method": "none",
-      "server_version": "4.9.6",
+      "server_version": "4.9.8",
       "version_pinned": false,
       "tools": {
         "query-docs": {
           "annotations_hash": "0ca84524cfe6cfd296997763f989db3b6d750d82600fa5e5f9414840014197c1",
-          "composite_hash": "38b694f0e509cb2c4aabb829b707a3b9830db3700053b926e286c19ff0333c1a",
-          "description_hash": "6735062f9f27dc57357a765d6e7f6105776642b7d2503b0f85e71d87550d5a41",
+          "composite_hash": "10bf9253e7748840995d1bac2d1690974bda8a8808333d1202029c09ac542c5e",
+          "description_hash": "1c2ef322b7e1c5dd87a7c64aeab6592fbf1a05dc0d1789890c29dbecd661e736",
           "schema_hash": "475760529c8280043d1e9796bd8cf3d5fb331732778038b96778be7f8bf9c5b8",
           "schema_resolution": "resolved",
           "effect": "read",
@@ -6630,23 +6630,25 @@
               ]
             }
           },
-          "description_text_hash": "5ddcdea929e787c37eca7d8b2404abeb9b38842ffa03159d1ef1ccaed4608597",
+          "description_text_hash": "604fcfb9ff242d6f42faafb77c6e201d01d87deb7830a2a2815aa02401b2c37d",
           "description_sentences": [
-            "65508c0a3078a8c4",
+            "090075aaca2de0e8",
+            "0957cff1c30799a4",
+            "7ebc7b7e12223dcc",
             "50c2e75016469e04",
             "c87970bacb739e8f",
             "4884e71daa3189a4",
             "1e88d5f81544bc3f",
             "67ee2a5b35edf2e6"
           ],
-          "approved_at": "2026-11-26T16:56:55Z",
+          "approved_at": "2026-12-08T18:26:58Z",
           "approved_by": "watch workflow",
-          "note": "observed 2026-11-26"
+          "note": "observed 2026-12-08"
         },
         "resolve-library-id": {
           "annotations_hash": "0ca84524cfe6cfd296997763f989db3b6d750d82600fa5e5f9414840014197c1",
-          "composite_hash": "a37791447bb001444035669c211db25f12c16aa19f2861c3c8e1b382c14f475b",
-          "description_hash": "0b33bdde9568e94bee2acc40a55f7776f1ec47d54aeec6537f14a6ed2a059132",
+          "composite_hash": "03fe43f62e72ad248dce642f782f096f43d029f9e3617205b66712f18ccfdf8f",
+          "description_hash": "3747530efaf627006d26573286ee58341ead58c5128397d3bbfa1a8614a8ca3e",
           "schema_hash": "e52b12c013e8b597ae73f0fce0c7cc575aa98e80651c35720284746851dd45d5",
           "schema_resolution": "resolved",
           "effect": "read",
@@ -6671,9 +6673,10 @@
               ]
             }
           },
-          "description_text_hash": "860e9040ce2563f481bf1b53ecf3e3bdead62793038aa523219849e4484d249e",
+          "description_text_hash": "48eafb751fc746ea30f78dd4b9b6e0052bc0d63bb0860f0b3c2a35bb1471428e",
           "description_sentences": [
-            "07035bcc3e2516b5",
+            "be66f8243d950470",
+            "c93535c6a66c0928",
             "8db618bbd88088ae",
             "3d07bc3dca0d123e",
             "5893b15d923a5247",
@@ -6682,25 +6685,25 @@
             "ff2d3f0af4bfd2e7",
             "746e8fd634de0d1c"
           ],
-          "approved_at": "2026-11-26T16:56:55Z",
+          "approved_at": "2026-12-08T18:26:58Z",
           "approved_by": "watch workflow",
-          "note": "observed 2026-11-26"
+          "note": "observed 2026-12-08"
         }
       },
       "first_observed": "2026-09-01T21:36:54Z"
     },
     "context7@stdio:npx": {
       "instructions_hash": "b531c067f0f4019604742f73558c5db092c7151793a4759fffb9a92fa13326fd",
-      "toolset_hash": "829c8b8430bd887c1f5718c25fa8a7a0c91ee1eb07807ddf4770d49057056053",
+      "toolset_hash": "418776083427b46ff8cd45e543b6c4a5e91532b4caa1d7c2a4199f61bf8889e6",
       "transport": "stdio",
       "auth_method": "none",
-      "server_version": "4.9.6",
+      "server_version": "4.9.8",
       "version_pinned": false,
       "tools": {
         "query-docs": {
           "annotations_hash": "0ca84524cfe6cfd296997763f989db3b6d750d82600fa5e5f9414840014197c1",
-          "composite_hash": "38b694f0e509cb2c4aabb829b707a3b9830db3700053b926e286c19ff0333c1a",
-          "description_hash": "6735062f9f27dc57357a765d6e7f6105776642b7d2503b0f85e71d87550d5a41",
+          "composite_hash": "10bf9253e7748840995d1bac2d1690974bda8a8808333d1202029c09ac542c5e",
+          "description_hash": "1c2ef322b7e1c5dd87a7c64aeab6592fbf1a05dc0d1789890c29dbecd661e736",
           "schema_hash": "475760529c8280043d1e9796bd8cf3d5fb331732778038b96778be7f8bf9c5b8",
           "schema_resolution": "resolved",
           "effect": "read",
@@ -6731,23 +6734,25 @@
               ]
             }
           },
-          "description_text_hash": "5ddcdea929e787c37eca7d8b2404abeb9b38842ffa03159d1ef1ccaed4608597",
+          "description_text_hash": "604fcfb9ff242d6f42faafb77c6e201d01d87deb7830a2a2815aa02401b2c37d",
           "description_sentences": [
-            "65508c0a3078a8c4",
+            "090075aaca2de0e8",
+            "0957cff1c30799a4",
+            "7ebc7b7e12223dcc",
             "50c2e75016469e04",
             "c87970bacb739e8f",
             "4884e71daa3189a4",
             "1e88d5f81544bc3f",
             "67ee2a5b35edf2e6"
           ],
-          "approved_at": "2026-11-24T17:46:52Z",
+          "approved_at": "2026-12-08T18:26:58Z",
           "approved_by": "watch workflow",
-          "note": "observed 2026-11-24"
+          "note": "observed 2026-12-08"
         },
         "resolve-library-id": {
           "annotations_hash": "0ca84524cfe6cfd296997763f989db3b6d750d82600fa5e5f9414840014197c1",
-          "composite_hash": "a37791447bb001444035669c211db25f12c16aa19f2861c3c8e1b382c14f475b",
-          "description_hash": "0b33bdde9568e94bee2acc40a55f7776f1ec47d54aeec6537f14a6ed2a059132",
+          "composite_hash": "03fe43f62e72ad248dce642f782f096f43d029f9e3617205b66712f18ccfdf8f",
+          "description_hash": "3747530efaf627006d26573286ee58341ead58c5128397d3bbfa1a8614a8ca3e",
           "schema_hash": "e52b12c013e8b597ae73f0fce0c7cc575aa98e80651c35720284746851dd45d5",
           "schema_resolution": "resolved",
           "effect": "read",
@@ -6772,9 +6777,10 @@
               ]
             }
           },
-          "description_text_hash": "860e9040ce2563f481bf1b53ecf3e3bdead62793038aa523219849e4484d249e",
+          "description_text_hash": "48eafb751fc746ea30f78dd4b9b6e0052bc0d63bb0860f0b3c2a35bb1471428e",
           "description_sentences": [
-            "07035bcc3e2516b5",
+            "be66f8243d950470",
+            "c93535c6a66c0928",
             "8db618bbd88088ae",
             "3d07bc3dca0d123e",
             "5893b15d923a5247",
@@ -6783,9 +6789,9 @@
             "ff2d3f0af4bfd2e7",
             "746e8fd634de0d1c"
           ],
-          "approved_at": "2026-11-24T17:46:52Z",
+          "approved_at": "2026-12-08T18:26:58Z",
           "approved_by": "watch workflow",
-          "note": "observed 2026-11-24"
+          "note": "observed 2026-12-08"
         }
       },
       "first_observed": "2026-09-01T21:36:54Z"
@@ -9190,10 +9196,10 @@
     },
     "k8s@stdio:npx": {
       "instructions_hash": "b531c067f0f4019604742f73558c5db092c7151793a4759fffb9a92fa13326fd",
-      "toolset_hash": "20ed99c9da95943764b9cfabcd369a23e77246202f4e94512a1878003d485d21",
+      "toolset_hash": "561fa649da83dbb3a4e59e28bbb2d83668f113c05569702fe340d0a3a47c70d5",
       "transport": "stdio",
       "auth_method": "none",
-      "server_version": "4.2.4",
+      "server_version": "4.2.5",
       "version_pinned": false,
       "tools": {
         "cleanup": {
@@ -9721,9 +9727,9 @@
         },
         "kubectl_logs": {
           "annotations_hash": "d6761b27d2f0af1e23664eab2c93892294964853725b402c831dcbd37f3dc7a8",
-          "composite_hash": "77c4a7197bf4e0a0b2e45b8ea34311c91902240cb890fa09af3f68624fea843f",
+          "composite_hash": "00981886ef03977c43023ef8da11d0108d8dd3f3436bb4b7fb51d7dce250c7d1",
           "description_hash": "2e1d9e95124693505e03ce2d910c9ca0757a90c2676e59492594605bbdfd78ea",
-          "schema_hash": "94b0c7bb369b5a8848bfef30049b999733b7c394022e5ceb0baf592ece698354",
+          "schema_hash": "08f354a29edccceb4ea4a51c493952c92a6bafa5deb85d75d6e71a7be7cbbdcf",
           "schema_resolution": "resolved",
           "effect": "read",
           "declared_ceiling": "read",
@@ -9778,7 +9784,10 @@
           "description_text_hash": "15c922d332d7c55939a72befd0c037d51220b122bfb66fe9554e2155cf88c649",
           "description_sentences": [
             "15c922d332d7c559"
-          ]
+          ],
+          "approved_at": "2026-12-08T18:26:58Z",
+          "approved_by": "watch workflow",
+          "note": "observed 2026-12-08"
         },
         "kubectl_patch": {
           "annotations_hash": "eb87dc6b037d748e5b790f51edfff0fe0561d7f8fd90f907ffe8710b2536bf05",
@@ -16054,17 +16063,17 @@
     },
     "searxng@stdio:npx": {
       "instructions_hash": "b531c067f0f4019604742f73558c5db092c7151793a4759fffb9a92fa13326fd",
-      "toolset_hash": "9df0423d7c8b72dfa561a85ec816f39c85d444f0ec85f6b732c1b1e5b5309935",
+      "toolset_hash": "26d4a960e31cc17d32eca45757d51ab2bce57aad6d968746bf1a1894dcb91a39",
       "transport": "stdio",
       "auth_method": "none",
-      "server_version": "2.12.0",
+      "server_version": "2.13.0",
       "version_pinned": false,
       "tools": {
         "searxng_instance_info": {
           "annotations_hash": "752b38557bb5e4eeabd19c13c9bf62034ec74ea0d92d40bc2f0e3f136c69d1fa",
-          "composite_hash": "e98c7376fa36a972ee84e7f3ccf53c985448e61a30d327f09556004d5669b603",
+          "composite_hash": "a0a2e89e52765c64309c5d04fed0be4b83d769aee458d9ddc97a2afacc09746a",
           "description_hash": "f52827fa50210d21488feb6816fa205f190bbce8f63ea0e15df675261b979206",
-          "schema_hash": "db4153cedaaa55ad463df12fef272a646cd5e4bda95271fd70b56a45558c6899",
+          "schema_hash": "94b428b90b6f07f2faeb939add22428b18aaeee6327df932f81e5cb2e5601db5",
           "schema_resolution": "resolved",
           "effect": "read",
           "declared_ceiling": "read",
@@ -16092,13 +16101,16 @@
           "description_text_hash": "0bbfb8bc2147493c4905c6df81eb61f3677874cd5e3335a540f4bb783d4a68ec",
           "description_sentences": [
             "0bbfb8bc2147493c"
-          ]
+          ],
+          "approved_at": "2026-12-08T18:26:58Z",
+          "approved_by": "watch workflow",
+          "note": "observed 2026-12-08"
         },
         "searxng_search_suggestions": {
           "annotations_hash": "752b38557bb5e4eeabd19c13c9bf62034ec74ea0d92d40bc2f0e3f136c69d1fa",
-          "composite_hash": "8bdc9dee381a957e0ae42da1112103443777c9a5d7a1e2c6819d2a6404e3866b",
+          "composite_hash": "4c3aab30c5a6af58fd56101e99816b41be018a9ed50ca4a0dcd1e99ac70c669a",
           "description_hash": "3386d0220d0456feef30e2841a39cbf1bf1087ab26105f7ec95b4545a35d3b1f",
-          "schema_hash": "5941e372e2522f201c58cbae3db2e6cd12607cbd577979a9d16c23e4e227252b",
+          "schema_hash": "48d5f7c6d18f2c9232e126eb321b28d6eac16d2756bab13f958030173442ca94",
           "schema_resolution": "resolved",
           "effect": "read",
           "declared_ceiling": "read",
@@ -16123,13 +16135,16 @@
           "description_sentences": [
             "89af357feae549f6",
             "05fa9ab8fda48632"
-          ]
+          ],
+          "approved_at": "2026-12-08T18:26:58Z",
+          "approved_by": "watch workflow",
+          "note": "observed 2026-12-08"
         },
         "searxng_web_search": {
           "annotations_hash": "752b38557bb5e4eeabd19c13c9bf62034ec74ea0d92d40bc2f0e3f136c69d1fa",
-          "composite_hash": "975de727c9e2d55fae289ba2a579e175904facf05b6c78b3e795750684f6addb",
+          "composite_hash": "aa0547c3d9777b84b52f333985dc9c31a10fa2a9c19927b0829b9978a02afc5c",
           "description_hash": "c5358de1fea6088e7f6406af658c50bc5bf9063e127c90d9920a09ee0f37a3c3",
-          "schema_hash": "b45fecb340ba7f0310a8e7dfef6097c51917eaf0f81e8571266cc2ee7daa9d3b",
+          "schema_hash": "96a9750675ef93732c28f79ff24bbf2dfb9eb096150ac3aa446f4e4d0361cbe5",
           "schema_resolution": "resolved",
           "effect": "read",
           "declared_ceiling": "read",
@@ -16190,9 +16205,9 @@
             "554cc4cb5888abf3",
             "9d6c576f0a66f986"
           ],
-          "approved_at": "2026-11-17T16:02:28Z",
+          "approved_at": "2026-12-08T18:26:58Z",
           "approved_by": "watch workflow",
-          "note": "observed 2026-11-17"
+          "note": "observed 2026-12-08"
         },
         "web_url_read": {
           "annotations_hash": "752b38557bb5e4eeabd19c13c9bf62034ec74ea0d92d40bc2f0e3f136c69d1fa",
@@ -16244,6 +16259,69 @@
             "0d8507bda65c16f0",
             "7da13f74d8ff2c2d"
           ]
+        },
+        "reverse_image_search": {
+          "annotations_hash": "752b38557bb5e4eeabd19c13c9bf62034ec74ea0d92d40bc2f0e3f136c69d1fa",
+          "composite_hash": "eb1aa3b77952a4f46fb00345f3fd6359d9e2f50dddb71a00daa24c33ec1687f3",
+          "description_hash": "abda4242e42257aa6fec375688116ea39f18ad23727c306deb1f6f323f043442",
+          "schema_hash": "fff7e23188dbebda641c1e7b2c666225e4c947402d01aee4e39d2aa52f635882",
+          "schema_resolution": "resolved",
+          "effect": "read",
+          "declared_ceiling": "read",
+          "annotations": {
+            "openWorldHint": true,
+            "readOnlyHint": true
+          },
+          "schema_shape": {
+            "required": [
+              "image_url"
+            ],
+            "properties": {
+              "categories": [
+                "string"
+              ],
+              "engines": [
+                "string"
+              ],
+              "image_url": [
+                "string"
+              ],
+              "language": [
+                "string"
+              ],
+              "min_score": [
+                "number"
+              ],
+              "num_results": [
+                "number"
+              ],
+              "pageno": [
+                "integer"
+              ],
+              "pages": [
+                "integer"
+              ],
+              "response_format": [
+                "string"
+              ],
+              "safesearch": [
+                "string"
+              ],
+              "time_range": [
+                "string"
+              ]
+            }
+          },
+          "description_text_hash": "0eb707e26a9ba5b0b77d2d99fde9aa7bb993f12261981e396971b35c96e49824",
+          "description_sentences": [
+            "7607bcbe6cc59794",
+            "e6213428f9c82ded",
+            "261b78bca8455959",
+            "f5c14b1c10bb2aa0"
+          ],
+          "approved_at": "2026-12-08T18:26:58Z",
+          "approved_by": "watch workflow",
+          "note": "observed 2026-12-08"
         }
       },
       "first_observed": "2026-09-01T21:36:54Z"
@@ -19391,7 +19469,7 @@
       "toolset_hash": "99f7542dcdbfcdeb55fdf1a15a5e2c8f3e8da37023cd8aca8b21a9250fac6666",
       "transport": "stdio",
       "auth_method": "none",
-      "server_version": "4.6.0",
+      "server_version": "4.7.0",
       "version_pinned": false,
       "tools": {
         "analyze_issue_with_seer": {

@@ -1,0 +1,251 @@
+{
+  "baseline": "baseline.json",
+  "changes": [
+    {
+      "rule": "DRIFT-003",
+      "severity": "high",
+      "title": "Description changed while schema did not",
+      "server": "context7-remote@http:mcp.context7.com",
+      "tool": "query-docs",
+      "detail": "the description or title changed while the schema did not",
+      "evidence": {
+        "description_hash_was": "6735062f9f27",
+        "description_hash_now": "1c2ef322b7e1",
+        "sentences_removed": [
+          "65508c0a3078a8c4"
+        ],
+        "sentences_added": [
+          "090075aaca2de0e8",
+          "0957cff1c30799a4",
+          "7ebc7b7e12223dcc"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-003",
+      "severity": "high",
+      "title": "Description changed while schema did not",
+      "server": "context7-remote@http:mcp.context7.com",
+      "tool": "resolve-library-id",
+      "detail": "the description or title changed while the schema did not",
+      "evidence": {
+        "description_hash_was": "0b33bdde9568",
+        "description_hash_now": "3747530efaf6",
+        "sentences_removed": [
+          "07035bcc3e2516b5"
+        ],
+        "sentences_added": [
+          "be66f8243d950470",
+          "c93535c6a66c0928"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-003",
+      "severity": "high",
+      "title": "Description changed while schema did not",
+      "server": "context7@stdio:npx",
+      "tool": "query-docs",
+      "detail": "the description or title changed while the schema did not",
+      "evidence": {
+        "description_hash_was": "6735062f9f27",
+        "description_hash_now": "1c2ef322b7e1",
+        "sentences_removed": [
+          "65508c0a3078a8c4"
+        ],
+        "sentences_added": [
+          "090075aaca2de0e8",
+          "0957cff1c30799a4",
+          "7ebc7b7e12223dcc"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-003",
+      "severity": "high",
+      "title": "Description changed while schema did not",
+      "server": "context7@stdio:npx",
+      "tool": "resolve-library-id",
+      "detail": "the description or title changed while the schema did not",
+      "evidence": {
+        "description_hash_was": "0b33bdde9568",
+        "description_hash_now": "3747530efaf6",
+        "sentences_removed": [
+          "07035bcc3e2516b5"
+        ],
+        "sentences_added": [
+          "be66f8243d950470",
+          "c93535c6a66c0928"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-007",
+      "severity": "medium",
+      "title": "New tool appeared",
+      "server": "searxng@stdio:npx",
+      "tool": "reverse_image_search",
+      "detail": "tool appeared in an approved server",
+      "evidence": {
+        "effect": "read"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "k8s@stdio:npx",
+      "tool": "kubectl_logs",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "94b0c7bb369b",
+        "schema_hash_now": "08f354a29edc"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "searxng@stdio:npx",
+      "tool": "searxng_instance_info",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "db4153cedaaa",
+        "schema_hash_now": "94b428b90b6f"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "searxng@stdio:npx",
+      "tool": "searxng_search_suggestions",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "5941e372e252",
+        "schema_hash_now": "48d5f7c6d18f"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "searxng@stdio:npx",
+      "tool": "searxng_web_search",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "b45fecb340ba",
+        "schema_hash_now": "96a9750675ef"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "azure@stdio:npx",
+      "tool": null,
+      "detail": "server version 3.0.1 -> 3.0.2",
+      "evidence": {
+        "was": "3.0.1",
+        "now": "3.0.2"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "context7-remote@http:mcp.context7.com",
+      "tool": null,
+      "detail": "server version 4.9.6 -> 4.9.8",
+      "evidence": {
+        "was": "4.9.6",
+        "now": "4.9.8"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "context7@stdio:npx",
+      "tool": null,
+      "detail": "server version 4.9.6 -> 4.9.8",
+      "evidence": {
+        "was": "4.9.6",
+        "now": "4.9.8"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "k8s@stdio:npx",
+      "tool": null,
+      "detail": "server version 4.2.4 -> 4.2.5",
+      "evidence": {
+        "was": "4.2.4",
+        "now": "4.2.5"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "searxng@stdio:npx",
+      "tool": null,
+      "detail": "server version 2.12.0 -> 2.13.0",
+      "evidence": {
+        "was": "2.12.0",
+        "now": "2.13.0"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "sentry@stdio:npx",
+      "tool": null,
+      "detail": "server version 4.6.0 -> 4.7.0",
+      "evidence": {
+        "was": "4.6.0",
+        "now": "4.7.0"
+      },
+      "excepted": false,
+      "exception_reason": null
+    }
+  ],
+  "new_servers": [],
+  "unwatched_or_unreachable": [],
+  "baselined_servers": 36,
+  "servers_reached": 36,
+  "coverage_pct": 100.0,
+  "expired_exceptions": [],
+  "runs": 1
+}
