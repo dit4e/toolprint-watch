@@ -1,0 +1,212 @@
+{
+  "baseline": "baseline.json",
+  "changes": [
+    {
+      "rule": "DRIFT-001",
+      "severity": "critical",
+      "title": "Effect class escalated",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_checkout",
+      "detail": "effect class escalated from write to irreversible (destructiveHint changed from false to true)",
+      "evidence": {
+        "was": "write",
+        "now": "irreversible",
+        "cause": "destructiveHint changed from false to true"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-001",
+      "severity": "critical",
+      "title": "Effect class escalated",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_merge",
+      "detail": "effect class escalated from write to irreversible (destructiveHint changed from false to true)",
+      "evidence": {
+        "was": "write",
+        "now": "irreversible",
+        "cause": "destructiveHint changed from false to true"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-003",
+      "severity": "high",
+      "title": "Description changed while schema did not",
+      "server": "playwright@stdio:npx",
+      "tool": "browser_console_messages",
+      "detail": "the description or title changed while the schema did not",
+      "evidence": {
+        "description_hash_was": "c230903ccf8f",
+        "description_hash_now": "7af393363c96",
+        "sentences_removed": [
+          "a9eb9ad8b91d058f"
+        ],
+        "sentences_added": [
+          "af447f900bbe31e5"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-003",
+      "severity": "high",
+      "title": "Description changed while schema did not",
+      "server": "playwright@stdio:npx",
+      "tool": "browser_network_requests",
+      "detail": "the description or title changed while the schema did not",
+      "evidence": {
+        "description_hash_was": "c17fa25d17aa",
+        "description_hash_now": "3947f1fbb1ef",
+        "sentences_removed": [
+          "1ec7861c324f4cd5"
+        ],
+        "sentences_added": [
+          "cf5277201feed1b7"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-009",
+      "severity": "low",
+      "title": "Additive schema change",
+      "server": "playwright@stdio:npx",
+      "tool": "browser_evaluate",
+      "detail": "optional parameter 'format' added",
+      "evidence": {
+        "breaking": [],
+        "additive": [
+          "optional parameter 'format' added"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-009",
+      "severity": "low",
+      "title": "Additive schema change",
+      "server": "playwright@stdio:npx",
+      "tool": "browser_take_screenshot",
+      "detail": "optional parameter 'omitBackground' added",
+      "evidence": {
+        "breaking": [],
+        "additive": [
+          "optional parameter 'omitBackground' added"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_diff",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "226a34c75e41",
+        "schema_hash_now": "35848cf21ff7"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_diff_staged",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "5e2f3c583532",
+        "schema_hash_now": "19e10fa69a21"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-015",
+      "severity": "low",
+      "title": "Schema changed inside its parameters",
+      "server": "mcp-git@stdio:uvx",
+      "tool": "git_diff_unstaged",
+      "detail": "no parameter was added, removed, retyped or made required; a description, enum, default or constraint inside the schema changed",
+      "evidence": {
+        "schema_hash_was": "ef9660c8ffd0",
+        "schema_hash_now": "675a60289c09"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "desktop-commander@stdio:npx",
+      "tool": null,
+      "detail": "server version 0.3.5 -> 0.3.6",
+      "evidence": {
+        "was": "0.3.5",
+        "now": "0.3.6"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "mcp-fetch@stdio:uvx",
+      "tool": null,
+      "detail": "server version 2026.12.5 -> 2026.12.11",
+      "evidence": {
+        "was": "2026.12.5",
+        "now": "2026.12.11"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "mcp-git@stdio:uvx",
+      "tool": null,
+      "detail": "server version 2026.12.5 -> 2026.12.11",
+      "evidence": {
+        "was": "2026.12.5",
+        "now": "2026.12.11"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "playwright@stdio:npx",
+      "tool": null,
+      "detail": "server version 1.66.0-alpha-2026-11-18 -> 1.66.0-alpha-2026-12-10",
+      "evidence": {
+        "was": "1.66.0-alpha-2026-11-18",
+        "now": "1.66.0-alpha-2026-12-10"
+      },
+      "excepted": false,
+      "exception_reason": null
+    }
+  ],
+  "new_servers": [],
+  "unwatched_or_unreachable": [],
+  "baselined_servers": 36,
+  "servers_reached": 36,
+  "coverage_pct": 100.0,
+  "expired_exceptions": [],
+  "runs": 1
+}
