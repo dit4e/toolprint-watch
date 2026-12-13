@@ -3,7 +3,7 @@
   "generator": "toolprint/0.3.8",
   "heuristics_version": 2,
   "created_at": "2026-09-01T21:36:54Z",
-  "approved_at": "2026-12-11T23:31:39Z",
+  "approved_at": "2026-12-13T21:37:28Z",
   "approved_by": "watch workflow",
   "note": "initial watchlist observation",
   "exceptions": [],
@@ -17225,7 +17225,7 @@
       "toolset_hash": "ea9bbb4cd46a84e4fb931ad8a5fe05099114edac63281cbf7b1485c3daf5cd0b",
       "transport": "stdio",
       "auth_method": "env_var",
-      "server_version": "3.5.1",
+      "server_version": "3.5.2",
       "version_pinned": false,
       "tools": {
         "web_fetch_exa": {
