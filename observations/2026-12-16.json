@@ -1,0 +1,104 @@
+{
+  "baseline": "baseline.json",
+  "changes": [
+    {
+      "rule": "DRIFT-009",
+      "severity": "low",
+      "title": "Additive schema change",
+      "server": "searxng@stdio:npx",
+      "tool": "reverse_image_search",
+      "detail": "optional parameter 'exclude_domains' added; optional parameter 'include_domains' added",
+      "evidence": {
+        "breaking": [],
+        "additive": [
+          "optional parameter 'exclude_domains' added",
+          "optional parameter 'include_domains' added"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-009",
+      "severity": "low",
+      "title": "Additive schema change",
+      "server": "searxng@stdio:npx",
+      "tool": "searxng_web_search",
+      "detail": "optional parameter 'exclude_domains' added; optional parameter 'include_domains' added",
+      "evidence": {
+        "breaking": [],
+        "additive": [
+          "optional parameter 'exclude_domains' added",
+          "optional parameter 'include_domains' added"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-009",
+      "severity": "low",
+      "title": "Additive schema change",
+      "server": "searxng@stdio:npx",
+      "tool": "web_url_read",
+      "detail": "optional parameter 'response_format' added",
+      "evidence": {
+        "breaking": [],
+        "additive": [
+          "optional parameter 'response_format' added"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "context7-remote@http:mcp.context7.com",
+      "tool": null,
+      "detail": "server version 4.9.9 -> 4.9.11",
+      "evidence": {
+        "was": "4.9.9",
+        "now": "4.9.11"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "context7@stdio:npx",
+      "tool": null,
+      "detail": "server version 4.9.9 -> 4.9.11",
+      "evidence": {
+        "was": "4.9.9",
+        "now": "4.9.11"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "searxng@stdio:npx",
+      "tool": null,
+      "detail": "server version 2.13.0 -> 2.14.0",
+      "evidence": {
+        "was": "2.13.0",
+        "now": "2.14.0"
+      },
+      "excepted": false,
+      "exception_reason": null
+    }
+  ],
+  "new_servers": [],
+  "unwatched_or_unreachable": [],
+  "baselined_servers": 36,
+  "servers_reached": 36,
+  "coverage_pct": 100.0,
+  "expired_exceptions": [],
+  "runs": 1
+}
