@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T02:21:49Z",
+  "generated_at": "2026-12-16T17:15:50Z",
   "generator": "toolprint/0.3.8",
   "heuristics_version": 2,
   "mode": "connect",
@@ -1662,10 +1662,10 @@
       "protocol_era": "modern",
       "protocol_version": "2026-07-28",
       "server_name": "Context7",
-      "server_version": "4.9.11",
+      "server_version": "4.9.13",
       "version_pinned": false,
       "installed_versions": [
-        "4.9.11"
+        "4.9.13"
       ],
       "tool_count": 2,
       "token_total": 1276,
@@ -1713,7 +1713,7 @@
       "protocol_era": "modern",
       "protocol_version": "2026-07-28",
       "server_name": "Context7",
-      "server_version": "4.9.11",
+      "server_version": "4.9.13",
       "version_pinned": false,
       "installed_versions": [],
       "tool_count": 2,
@@ -9612,7 +9612,7 @@
             "command": "npx"
           },
           "explicit/explicit/context7": {
-            "running_version": "4.9.11",
+            "running_version": "4.9.13",
             "reported_name": "Context7",
             "command": "npx"
           },
@@ -9966,62 +9966,15 @@
   "collection_errors": [],
   "drift": [
     {
-      "rule": "DRIFT-009",
-      "severity": "low",
-      "title": "Additive schema change",
-      "server": "searxng@stdio:npx",
-      "tool": "reverse_image_search",
-      "detail": "optional parameter 'exclude_domains' added; optional parameter 'include_domains' added",
-      "evidence": {
-        "breaking": [],
-        "additive": [
-          "optional parameter 'exclude_domains' added",
-          "optional parameter 'include_domains' added"
-        ]
-      },
-      "excepted": false
-    },
-    {
-      "rule": "DRIFT-009",
-      "severity": "low",
-      "title": "Additive schema change",
-      "server": "searxng@stdio:npx",
-      "tool": "searxng_web_search",
-      "detail": "optional parameter 'exclude_domains' added; optional parameter 'include_domains' added",
-      "evidence": {
-        "breaking": [],
-        "additive": [
-          "optional parameter 'exclude_domains' added",
-          "optional parameter 'include_domains' added"
-        ]
-      },
-      "excepted": false
-    },
-    {
-      "rule": "DRIFT-009",
-      "severity": "low",
-      "title": "Additive schema change",
-      "server": "searxng@stdio:npx",
-      "tool": "web_url_read",
-      "detail": "optional parameter 'response_format' added",
-      "evidence": {
-        "breaking": [],
-        "additive": [
-          "optional parameter 'response_format' added"
-        ]
-      },
-      "excepted": false
-    },
-    {
       "rule": "DRIFT-013",
       "severity": "low",
       "title": "Server version changed",
       "server": "context7-remote@http:mcp.context7.com",
       "tool": null,
-      "detail": "server version 4.9.9 -> 4.9.11",
+      "detail": "server version 4.9.11 -> 4.9.13",
       "evidence": {
-        "was": "4.9.9",
-        "now": "4.9.11"
+        "was": "4.9.11",
+        "now": "4.9.13"
       },
       "excepted": false
     },
@@ -10031,23 +9984,10 @@
       "title": "Server version changed",
       "server": "context7@stdio:npx",
       "tool": null,
-      "detail": "server version 4.9.9 -> 4.9.11",
+      "detail": "server version 4.9.11 -> 4.9.13",
       "evidence": {
-        "was": "4.9.9",
-        "now": "4.9.11"
-      },
-      "excepted": false
-    },
-    {
-      "rule": "DRIFT-013",
-      "severity": "low",
-      "title": "Server version changed",
-      "server": "searxng@stdio:npx",
-      "tool": null,
-      "detail": "server version 2.13.0 -> 2.14.0",
-      "evidence": {
-        "was": "2.13.0",
-        "now": "2.14.0"
+        "was": "4.9.11",
+        "now": "4.9.13"
       },
       "excepted": false
     }
