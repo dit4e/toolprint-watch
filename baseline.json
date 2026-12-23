@@ -3,7 +3,7 @@
   "generator": "toolprint/0.3.8",
   "heuristics_version": 2,
   "created_at": "2026-09-01T21:36:54Z",
-  "approved_at": "2026-12-22T14:02:41Z",
+  "approved_at": "2026-12-23T13:50:48Z",
   "approved_by": "watch workflow",
   "note": "initial watchlist observation",
   "exceptions": [],
@@ -7035,7 +7035,7 @@
       "toolset_hash": "418776083427b46ff8cd45e543b6c4a5e91532b4caa1d7c2a4199f61bf8889e6",
       "transport": "http",
       "auth_method": "none",
-      "server_version": "4.9.17",
+      "server_version": "4.9.19",
       "version_pinned": false,
       "tools": {
         "query-docs": {
@@ -7139,7 +7139,7 @@
       "toolset_hash": "418776083427b46ff8cd45e543b6c4a5e91532b4caa1d7c2a4199f61bf8889e6",
       "transport": "stdio",
       "auth_method": "none",
-      "server_version": "4.9.17",
+      "server_version": "4.9.19",
       "version_pinned": false,
       "tools": {
         "query-docs": {
@@ -16489,17 +16489,17 @@
     },
     "qdrant@stdio:uvx": {
       "instructions_hash": "b531c067f0f4019604742f73558c5db092c7151793a4759fffb9a92fa13326fd",
-      "toolset_hash": "5af556d9d9509f19ff79d37122b5aa4100e750ffbf736d66f8885c9d313adabf",
+      "toolset_hash": "1006ea0533bb46eb375b0ce47918e4feaa52d1b9287aa71c45cce10bdb990688",
       "transport": "stdio",
       "auth_method": "none",
-      "server_version": "1.30.0",
+      "server_version": "0.9.0",
       "version_pinned": false,
       "tools": {
         "qdrant-find": {
           "annotations_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-          "composite_hash": "ba2cef7c8c402d6e19ed2e4ba07fb31b884a5bce1e951e49ee63658c97668b70",
-          "description_hash": "e76208f27e47afe68a893549b36b013dad439acc4c8dba3a7c820cebd62578cd",
-          "schema_hash": "647231b0ce91ba28fba46261f32d82d47a6f68261772cdd1a469d7870a604747",
+          "composite_hash": "9895592a6d244ad4ab4437363478fd6ce054bc069c7aceba680907c1a3acf8af",
+          "description_hash": "873877c02e8b26b9da7c25b91edec006a0326f8b6eca93f05c44be8f9c304d51",
+          "schema_hash": "dff7cc3652b1b1c9a1b7a64dfed2a25463d47574ff55795eee7928ec60fe15a0",
           "schema_resolution": "resolved",
           "effect": "read",
           "declared_ceiling": null,
@@ -16518,17 +16518,20 @@
               ]
             }
           },
-          "description_text_hash": "0f595d3d5d28bbf967323f0f96b7841137acdba80fed0662f3d746bb306f6422",
+          "description_text_hash": "7aad4cf5b157b0ae2c5ed9576170c8a36fb5e0b6346bb089351628ea7d2436c0",
           "description_sentences": [
-            "66b7d2373ab9efa3",
+            "8363dbee4b2c7df5",
             "c3fd68d17cd14a8f"
-          ]
+          ],
+          "approved_at": "2026-12-23T13:50:48Z",
+          "approved_by": "watch workflow",
+          "note": "observed 2026-12-23"
         },
         "qdrant-store": {
           "annotations_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-          "composite_hash": "98c57dc12bd4ffb78c3ad69dd2ab971887b3f29e5e5f48bd883043ac4e474a42",
-          "description_hash": "fe6aadbd792b445ee06bde4231af1b1c12f17200874474bb3113fa1361881561",
-          "schema_hash": "3dddffcb0909bb8e9edf9a6c62c152c6bb6b1263492c78cbf574e7cb8a6da2a4",
+          "composite_hash": "59666b2ff1b8ac5b4c98e5764b7bb3a464ff9d45089899043b178054f76f7f5a",
+          "description_hash": "6be259596f2b429d546f0d3610199d3674a4da1b12f1fcbc3b440703ffb18f58",
+          "schema_hash": "bb7188f7aa7944dfdcd791988ebac6ce505c2aa750b00aaeeae8d679d3b7181e",
           "schema_resolution": "resolved",
           "effect": "unknown",
           "declared_ceiling": null,
@@ -16548,10 +16551,13 @@
               "metadata": []
             }
           },
-          "description_text_hash": "482fae25e1f6dbb4d6d40bd65b92c83975bbb01c20e36bb73351b18ca47a7070",
+          "description_text_hash": "b2339b69a62a8d73ef6cffb977c26cbe969cb09bacc61a6c3a9427e05dbb8f39",
           "description_sentences": [
-            "482fae25e1f6dbb4"
-          ]
+            "b2339b69a62a8d73"
+          ],
+          "approved_at": "2026-12-23T13:50:48Z",
+          "approved_by": "watch workflow",
+          "note": "observed 2026-12-23"
         }
       },
       "first_observed": "2026-09-01T21:36:54Z"
@@ -17716,124 +17722,12 @@
     },
     "firecrawl@stdio:npx": {
       "instructions_hash": "b531c067f0f4019604742f73558c5db092c7151793a4759fffb9a92fa13326fd",
-      "toolset_hash": "bf1e8f91f65612e46216273fd76ac61f90d72f1b4a6aeb8bca2e2d1acd8cf1d7",
+      "toolset_hash": "1da01e1991cec65b0177297208ba1c7823ba2a99a38c7778b6be42cf287f1721",
       "transport": "stdio",
       "auth_method": "env_var",
-      "server_version": "3.46.0",
+      "server_version": "3.47.0",
       "version_pinned": false,
       "tools": {
-        "firecrawl_agent": {
-          "annotations_hash": "c9903ba1b7cf8b87f608809e1fd19b6cdb71bd0aaa8c28730cd3d68b3f82a83b",
-          "composite_hash": "615c06c9c3b56eab01a20222f58c72ccaf288a1bd4d776d7daf657e2b9ebf835",
-          "description_hash": "ad938c86136e6e8ffdaec0c7f962843d35011eb19eeeb48c447ef68ae1d33df9",
-          "schema_hash": "879ea90d549a2326524528244e7a58972b0d22f0494a51e66aa5bab573460c1f",
-          "schema_resolution": "resolved",
-          "effect": "read",
-          "declared_ceiling": "read",
-          "annotations": {
-            "destructiveHint": false,
-            "idempotentHint": false,
-            "openWorldHint": true,
-            "readOnlyHint": true,
-            "title": "Firecrawl agent"
-          },
-          "schema_shape": {
-            "required": [
-              "prompt"
-            ],
-            "properties": {
-              "effort": [
-                "string"
-              ],
-              "exchange": [
-                "object"
-              ],
-              "maxCredits": [
-                "integer"
-              ],
-              "mode": [
-                "string"
-              ],
-              "prompt": [
-                "string"
-              ],
-              "schema": [
-                "object"
-              ],
-              "strictConstrainToURLs": [
-                "boolean"
-              ],
-              "threadId": [
-                "string"
-              ],
-              "urls": [
-                "array"
-              ],
-              "zeroDataRetention": [
-                "boolean"
-              ]
-            }
-          },
-          "description_text_hash": "c70a07181e85574878efd9161d9c0ebf838b3880650d863c55ee62a3bbc88ca7",
-          "description_sentences": [
-            "0b90ef2e3a0ffa7e",
-            "e0c5f7b2884b15ba",
-            "595bcc93e65cca10",
-            "da1ea7337db66cf1",
-            "0c22c1b1a0f2fa2a",
-            "6a71170bcd243cbe",
-            "5f0da0c738494d8f",
-            "bf6e474fb4aa8107",
-            "7f7039d9d5e1761c",
-            "dfcf2072e6e60912",
-            "d5eefd5e51ccc261",
-            "e84fc9b38be044f0",
-            "d7d77d1778ca904a",
-            "83cccfbc59e7dfa2",
-            "79949e7a9bbf8fc6",
-            "c971fbf8eb492794",
-            "0eb958a662092d1e"
-          ],
-          "approved_at": "2026-12-17T13:05:28Z",
-          "approved_by": "watch workflow",
-          "note": "observed 2026-12-17"
-        },
-        "firecrawl_agent_status": {
-          "annotations_hash": "853b319b7a20608777c3013d7f32e7ab1931dc3021c48006812f298c1a8c7964",
-          "composite_hash": "325d37fd1aab1d67e60f73fa1bbc2ce56a9d853bb418da0de606a0c3e00d06f6",
-          "description_hash": "9176fe9ff898b3c717edd20bd130d27914b5af831df00b34edb4095d09c63800",
-          "schema_hash": "a735e60e0f5921faa87d937640fdda47595f1e9217c9b9b4cd58796eab523bfb",
-          "schema_resolution": "resolved",
-          "effect": "read",
-          "declared_ceiling": "read",
-          "annotations": {
-            "destructiveHint": false,
-            "openWorldHint": false,
-            "readOnlyHint": true,
-            "title": "Firecrawl agent status"
-          },
-          "schema_shape": {
-            "required": [
-              "id"
-            ],
-            "properties": {
-              "id": [
-                "string"
-              ]
-            }
-          },
-          "description_text_hash": "38341c9e17920bf5f749ec88ccfc76c3a4e4f2b593e4c1b1fe2db89e9952683c",
-          "description_sentences": [
-            "26adf9a56f321859",
-            "30078df927f669df",
-            "2884eabf0a201344",
-            "0faf01357ff2a9d1",
-            "6dcc924d0f09baff"
-          ],
-          "approved_at": "2026-12-17T13:05:28Z",
-          "approved_by": "watch workflow",
-          "note": "observed 2026-12-17"
-        },
         "firecrawl_check_crawl_status": {
           "annotations_hash": "e581f10b64c0272289928358ce996e409564b5826d281d9806903743c2e110cb",
           "composite_hash": "8e495543a45d5330b8f3b3eadc9e748e565eaa7ba02528e911e118c438be6b89",
