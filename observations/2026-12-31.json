@@ -1,0 +1,132 @@
+{
+  "baseline": "baseline.json",
+  "changes": [
+    {
+      "rule": "DRIFT-003",
+      "severity": "high",
+      "title": "Description changed while schema did not",
+      "server": "context7-remote@http:mcp.context7.com",
+      "tool": "query-docs",
+      "detail": "the description or title changed while the schema did not",
+      "evidence": {
+        "description_hash_was": "1c2ef322b7e1",
+        "description_hash_now": "ad4d08d380c9",
+        "sentences_removed": [
+          "090075aaca2de0e8",
+          "0957cff1c30799a4",
+          "7ebc7b7e12223dcc"
+        ],
+        "sentences_added": [
+          "2e4caed42dd7273c",
+          "9d295f2446bb11a7",
+          "aaae2ad3c9a2c4b8"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-003",
+      "severity": "high",
+      "title": "Description changed while schema did not",
+      "server": "context7-remote@http:mcp.context7.com",
+      "tool": "resolve-library-id",
+      "detail": "the description or title changed while the schema did not",
+      "evidence": {
+        "description_hash_was": "3747530efaf6",
+        "description_hash_now": "ce783add2535",
+        "sentences_removed": [
+          "be66f8243d950470",
+          "c93535c6a66c0928"
+        ],
+        "sentences_added": [
+          "3ba1ce2d6bab42d9",
+          "5586d2df5432f749"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-003",
+      "severity": "high",
+      "title": "Description changed while schema did not",
+      "server": "context7@stdio:npx",
+      "tool": "query-docs",
+      "detail": "the description or title changed while the schema did not",
+      "evidence": {
+        "description_hash_was": "1c2ef322b7e1",
+        "description_hash_now": "ad4d08d380c9",
+        "sentences_removed": [
+          "090075aaca2de0e8",
+          "0957cff1c30799a4",
+          "7ebc7b7e12223dcc"
+        ],
+        "sentences_added": [
+          "2e4caed42dd7273c",
+          "9d295f2446bb11a7",
+          "aaae2ad3c9a2c4b8"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-003",
+      "severity": "high",
+      "title": "Description changed while schema did not",
+      "server": "context7@stdio:npx",
+      "tool": "resolve-library-id",
+      "detail": "the description or title changed while the schema did not",
+      "evidence": {
+        "description_hash_was": "3747530efaf6",
+        "description_hash_now": "ce783add2535",
+        "sentences_removed": [
+          "be66f8243d950470",
+          "c93535c6a66c0928"
+        ],
+        "sentences_added": [
+          "3ba1ce2d6bab42d9",
+          "5586d2df5432f749"
+        ]
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "context7-remote@http:mcp.context7.com",
+      "tool": null,
+      "detail": "server version 4.9.21 -> 4.9.22",
+      "evidence": {
+        "was": "4.9.21",
+        "now": "4.9.22"
+      },
+      "excepted": false,
+      "exception_reason": null
+    },
+    {
+      "rule": "DRIFT-013",
+      "severity": "low",
+      "title": "Server version changed",
+      "server": "context7@stdio:npx",
+      "tool": null,
+      "detail": "server version 4.9.21 -> 4.9.22",
+      "evidence": {
+        "was": "4.9.21",
+        "now": "4.9.22"
+      },
+      "excepted": false,
+      "exception_reason": null
+    }
+  ],
+  "new_servers": [],
+  "unwatched_or_unreachable": [],
+  "baselined_servers": 36,
+  "servers_reached": 36,
+  "coverage_pct": 100.0,
+  "expired_exceptions": [],
+  "runs": 1
+}
